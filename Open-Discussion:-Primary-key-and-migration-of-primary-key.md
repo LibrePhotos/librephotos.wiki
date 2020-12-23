@@ -11,8 +11,8 @@ E.g. write a class (extending Operation)  that:
 After that, create a another class that extends Operation which:
 * Creates a new ULID field in the front (if supported by DB)
 * Ideally create it with the date of the picture if supported by the python impl
-** We should just use the upload date for the ULID.
-** Google will use the upload date for sorting photos which do not have exif dates
+  * We should just use the upload date for the ULID.
+  * Google will use the upload date for sorting photos which do not have exif dates
 
 After that, create a another class that extends Operation which:
 * Set the primary key to the new syntetic ULID field
