@@ -1,1 +1,0 @@
-Here you will find documentation on the inner workings of Libre Photos. This is intend for use by the Dev team to document how stuff works. 
