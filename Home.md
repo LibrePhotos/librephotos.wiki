@@ -1,1 +1,2 @@
-Welcome to the librephotos wiki!
+Welcome to the Libre Photos wiki!
+
